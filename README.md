@@ -102,9 +102,7 @@ After each operation, you'll be prompted to return to the menu (`y`) or exit (`e
 
 Contributions are welcome. Please open an issue to discuss proposed changes, and submit pull requests with clear descriptions of the fix or feature, especially for the known issues listed above.
 
-## License
 
-This project is licensed under the terms specified in the `LICENSE` file. *(Add your chosen license here, e.g., MIT, GPL-3.0.)*
 
 ---
 
